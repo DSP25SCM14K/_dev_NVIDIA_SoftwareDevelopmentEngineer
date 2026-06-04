@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#060d0a">
+    <meta
+      name="description"
+      content="Dev Kumar portfolio for Software Development Engineer roles across C/C++, CUDA, OpenCL, OpenGL, DirectX, device drivers, embedded systems, Linux kernel programming, profiling, and GPU systems."
+    >
+    <title>Dev Kumar | Software Development Engineer</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" as="image" href="assets/gpu-systems-hero.webp">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="texture" aria-hidden="true"></div>
+    <header class="topbar" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Dev Kumar home"><span>DK</span></a>
+      <nav>
+        <a href="#systems">Systems</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+      </nav>
+      <div class="top-actions">
+        <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero section-shell" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/gpu-systems-hero.webp"
+          alt="Dark GPU software stack with compute kernels, command streams, device driver boundary, Linux kernel layer, graphics pipeline, memory hierarchy, hardware counters, and profiling traces"
+        >
+        <div class="hero-wash" aria-hidden="true"></div>
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="trace-line trace-a" aria-hidden="true"></div>
+        <div class="trace-line trace-b" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow">Software Development Engineer - C/C++, CUDA, GPU systems, device drivers</p>
+          <h1 id="hero-title">I build performance-critical software close to the hardware.</h1>
+          <p class="hero-copy">
+            8+ years designing, debugging, and optimizing C/C++ systems across CUDA, OpenCL,
+            OpenGL, DirectX/D3D-style rendering, Linux kernel and device-driver boundaries,
+            embedded systems, profiling, parallel execution, and GPU/CPU architecture.
+          </p>
+          <p class="typed-line" aria-live="polite">
+            <span id="typed-prefix">Currently focused on</span>
+            <span id="typed-text">CUDA kernels that expose the real bottleneck</span>
+          </p>
+          <div class="hero-actions" aria-label="Portfolio actions">
+            <a class="button primary" href="#experience">View Experience</a>
+            <a class="button secondary" href="#projects">View Projects</a>
+          </div>
+        </div>
+
+        <div class="metric-strip" aria-label="Career metrics">
+          <article>
+            <strong data-count="8">0</strong>
+            <span>years across systems, embedded, GPU, and performance software</span>
+          </article>
+          <article>
+            <strong data-count="40" data-suffix="%">0</strong>
+            <span>latency reduction through parallel processing and profiling</span>
+          </article>
+          <article>
+            <strong data-count="30" data-suffix="%">0</strong>
+            <span>frame-time improvement through graphics-pipeline optimization</span>
+          </article>
+          <article>
+            <strong data-count="24">0</strong>
+            <span>x7 systems supported through low-level diagnostics and reliability work</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="systems" class="section-shell systems-section reveal" aria-labelledby="systems-title">
+        <div class="section-kicker">Role fit</div>
+        <div class="section-heading">
+          <h2 id="systems-title">High-performance software needs mechanical sympathy from API to silicon.</h2>
+          <p>
+            My work sits at the edge where C++ design, driver behavior, kernel interfaces, GPU memory,
+            asynchronous command streams, and profiling traces turn into real latency, frame time,
+            throughput, and stability numbers.
+          </p>
+        </div>
+        <div class="signal-grid">
+          <article class="signal-card">
+            <span class="signal-icon">01</span>
+            <h3>C/C++ systems engineering</h3>
+            <p>
+              C, modern C++11/14/17/20, Python, Bash, object-oriented design, data structures,
+              algorithms, RAII, smart pointers, move semantics, unit testing, and maintainable modules.
+            </p>
+          </article>
+          <article class="signal-card">
+            <span class="signal-icon">02</span>
+            <h3>GPU compute and parallel execution</h3>
+            <p>
+              CUDA, OpenCL, asynchronous processing, multi-core CPU/GPU coordination, OpenMP,
+              Pthreads, SIMD, benchmarking, and performance analysis for throughput-sensitive workloads.
+            </p>
+          </article>
+          <article class="signal-card">
+            <span class="signal-icon">03</span>
+            <h3>Graphics and rendering pipelines</h3>
+            <p>
+              OpenGL, DirectX/D3D-style pipeline design, shaders, rasterization, texture mapping,
+              framebuffers, draw-call batching, and tighter CPU-GPU communication.
+            </p>
+          </article>
+          <article class="signal-card">
+            <span class="signal-icon">04</span>
+            <h3>Drivers, embedded, and OS internals</h3>
+            <p>
+              Linux kernel programming, device drivers, embedded systems, IPC, multithreading,
+              memory-mapped I/O, kernel/driver debugging, and hardware performance counters.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="architecture" class="section-shell architecture-section reveal" aria-labelledby="architecture-title">
+        <div class="section-kicker">Architecture</div>
+        <div class="section-heading">
+          <h2 id="architecture-title">A GPU systems map for compute kernels, driver boundaries, and profiling loops.</h2>
+          <p>
+            The systems I keep returning to are the ones where a small observation in a trace can change
+            the shape of the code: memory movement, queue scheduling, sync fences, cache behavior,
+            shader work, or driver-level dispatch.
+          </p>
+        </div>
+
+        <div class="diagram-panel" aria-label="GPU systems software architecture diagram">
+          <svg class="gpu-diagram" viewBox="0 0 1180 540" role="img" aria-labelledby="diagram-title diagram-desc">
+            <title id="diagram-title">GPU systems software workflow</title>
+            <desc id="diagram-desc">
+              Flow from C++ application code through compute and graphics APIs, asynchronous streams,
+              device driver and Linux kernel boundaries, GPU engines, memory hierarchy, profiling,
+              hardware counters, and test automation feedback.
+            </desc>
+            <defs>
+              <linearGradient id="gpuFlow" x1="0%" x2="100%" y1="0%" y2="0%">
+                <stop offset="0%" stop-color="#9dff57"/>
+                <stop offset="45%" stop-color="#47f0cf"/>
+                <stop offset="78%" stop-color="#49b7ff"/>
+                <stop offset="100%" stop-color="#ffd166"/>
+              </linearGradient>
+              <filter id="diagramGlow" x="-35%" y="-35%" width="170%" height="170%">
+                <feGaussianBlur stdDeviation="4" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <rect x="24" y="34" width="1132" height="470" rx="18" fill="#07110f" stroke="#224333"/>
+
+            <g class="diagram-flow">
+              <path d="M130 142 H298"/>
+              <path d="M298 142 H488"/>
+              <path d="M488 142 H700"/>
+              <path d="M700 142 H900"/>
+              <path d="M588 222 V316"/>
+              <path d="M782 222 V316"/>
+              <path d="M980 222 V316"/>
+              <path d="M216 390 H402"/>
+              <path d="M402 390 H596"/>
+              <path d="M596 390 H792"/>
+              <path d="M792 390 H988"/>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="62" y="86" width="160" height="120" rx="14"/>
+              <text x="142" y="122">C++ Host</text>
+              <text x="142" y="154">OO modules</text>
+              <text x="142" y="180">job system</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="268" y="76" width="180" height="140" rx="14"/>
+              <text x="358" y="116">Compute APIs</text>
+              <text x="358" y="150">CUDA</text>
+              <text x="358" y="176">OpenCL</text>
+              <text x="358" y="202">async queues</text>
+            </g>
+
+            <g class="diagram-node core-node">
+              <rect x="496" y="58" width="214" height="178" rx="16"/>
+              <text x="603" y="104">GPU Work</text>
+              <text x="603" y="138">kernels</text>
+              <text x="603" y="164">streams</text>
+              <text x="603" y="190">memory copies</text>
+              <text x="603" y="216">sync fences</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="760" y="76" width="178" height="140" rx="14"/>
+              <text x="849" y="116">Graphics</text>
+              <text x="849" y="150">OpenGL</text>
+              <text x="849" y="176">D3D</text>
+              <text x="849" y="202">shaders</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="986" y="86" width="136" height="120" rx="14"/>
+              <text x="1054" y="122">Profiler</text>
+              <text x="1054" y="154">traces</text>
+              <text x="1054" y="180">counters</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="112" y="330" width="176" height="124" rx="14"/>
+              <text x="200" y="368">Device Driver</text>
+              <text x="200" y="400">dispatch</text>
+              <text x="200" y="424">memory mgmt</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="332" y="330" width="176" height="124" rx="14"/>
+              <text x="420" y="368">Linux Kernel</text>
+              <text x="420" y="400">IRQ IPC</text>
+              <text x="420" y="424">MMIO</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="552" y="330" width="176" height="124" rx="14"/>
+              <text x="640" y="368">GPU Engine</text>
+              <text x="640" y="400">SIMT</text>
+              <text x="640" y="424">wavefronts</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="772" y="330" width="176" height="124" rx="14"/>
+              <text x="860" y="368">Memory</text>
+              <text x="860" y="400">cache</text>
+              <text x="860" y="424">bandwidth</text>
+            </g>
+
+            <g class="diagram-node">
+              <rect x="992" y="330" width="136" height="124" rx="14"/>
+              <text x="1060" y="368">CI + TDD</text>
+              <text x="1060" y="400">tests</text>
+              <text x="1060" y="424">reviews</text>
+            </g>
+
+            <g class="pulse-group">
+              <circle cx="496" cy="142" r="7"/>
+              <circle cx="700" cy="142" r="7"/>
+              <circle cx="782" cy="316" r="7"/>
+              <circle cx="988" cy="390" r="7"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="mobile-flow" aria-label="Mobile architecture summary">
+          <article><strong>Model</strong><span>C++ ownership, data layout, job systems, and clean module boundaries</span></article>
+          <article><strong>Dispatch</strong><span>CUDA/OpenCL kernels, streams, copies, and synchronization fences</span></article>
+          <article><strong>Render</strong><span>OpenGL/D3D pipeline, shaders, rasterization, buffers, and textures</span></article>
+          <article><strong>Measure</strong><span>Profiling traces, hardware counters, benchmarks, and test feedback</span></article>
+        </div>
+      </section>
+
+      <section class="section-shell rhythm-section reveal" aria-labelledby="rhythm-title">
+        <div class="section-kicker">Engineering rhythm</div>
+        <div class="rhythm-layout">
+          <div>
+            <h2 id="rhythm-title">I like the point where the trace stops being noise and starts explaining the machine.</h2>
+            <p>
+              The work is careful and concrete: shape the data, reduce synchronization, test the edge cases,
+              read the profiler, explain the trade-off, and leave the module easier for the next engineer to reason about.
+            </p>
+          </div>
+          <div class="rhythm-list">
+            <article>
+              <span class="rhythm-index">Profile</span>
+              <p>Start with evidence: traces, counters, benchmarks, cache behavior, thread scheduling, and GPU occupancy signals.</p>
+            </article>
+            <article>
+              <span class="rhythm-index">Optimize</span>
+              <p>Move the real bottleneck by changing data layout, memory movement, queueing, synchronization, or CPU-GPU handoff.</p>
+            </article>
+            <article>
+              <span class="rhythm-index">Stabilize</span>
+              <p>Wrap low-level changes in clean C++ interfaces, tests, reviews, and release practices that hold up in a larger system.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section-shell experience-section reveal" aria-labelledby="experience-title">
+        <div class="section-kicker">Experience</div>
+        <div class="section-heading">
+          <h2 id="experience-title">Systems, GPU, and low-level software experience</h2>
+          <p>All work-experience bullets from the resume are included below.</p>
+        </div>
+
+        <div class="experience-timeline">
+          <article class="experience-card">
+            <div class="experience-meta">
+              <span>Mar 2025 - Present</span>
+              <strong>Sprouts AI | Software Engineer (C++ / GPU Systems)</strong>
+              <small>Chicago, IL</small>
+            </div>
+            <ul>
+              <li>Engineered low-latency C++17 backend services with CUDA-accelerated compute kernels, reducing batch processing latency ~40% by exploiting parallel and asynchronous processing across multi-core CPU and GPU.</li>
+              <li>Built GPU-accelerated real-time 3D rendering on an OpenGL/DirectX (D3D)-style pipeline (shaders, vertex/index buffers, framebuffers, rasterization, texture mapping), cutting frame time ~30% via draw-call batching and tighter CPU-GPU communication.</li>
+              <li>Debugged and optimized close-to-hardware data paths integrating C++ services with GPU compute, using profiling and software performance analysis to remove bottlenecks across CPU and GPU execution.</li>
+              <li>Applied object-oriented design and modern C++ (smart pointers, move semantics, RAII) to deliver clean, well-tested, maintainable modules in a complex enterprise codebase.</li>
+              <li>Collaborated cross-functionally to ship quality software engineering solutions on schedule using Agile, CI/CD, and TDD, communicating low-level design trade-offs to non-specialist stakeholders.</li>
+            </ul>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-meta">
+              <span>Aug 2023 - Mar 2025</span>
+              <strong>Resilience Inc | Software Engineer (C/C++ / Systems)</strong>
+              <small>Chicago, IL</small>
+            </div>
+            <ul>
+              <li>Developed and refactored core C/C++17 backend components for a high-traffic platform, improving execution speed and responsiveness while strengthening stability through cache-aware, OO design.</li>
+              <li>Built profiling and benchmarking tooling in C++ to drive performance analysis and low-level optimization, cutting average request latency 15% by tuning data structures and concurrency.</li>
+              <li>Authored well-tested, maintainable C/C++ code with unit tests and code reviews, debugging complex software systems and architectures to deliver reliable releases on schedule.</li>
+            </ul>
+          </article>
+
+          <article class="experience-card">
+            <div class="experience-meta">
+              <span>Apr 2018 - Aug 2023</span>
+              <strong>Tata Steel | Software Engineer (Device Drivers / Embedded)</strong>
+            </div>
+            <ul>
+              <li>Programmed and maintained low-level C/C++ device drivers integrating industrial hardware and GPU-enabled monitoring units, enabling real-time, close-to-hardware fault detection.</li>
+              <li>Optimized real-time C++ services for line automation by fine-tuning data structures and multi-threaded scheduling, raising throughput and reliability for performance-critical workloads.</li>
+              <li>Built embedded C++ diagnostic tools reading hardware performance counters, debugging across the kernel/driver boundary to support proactive maintenance on a 24/7 system.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section-shell projects-section reveal" aria-labelledby="projects-title">
+        <div class="section-kicker">Projects</div>
+        <div class="section-heading">
+          <h2 id="projects-title">Selected engineering work</h2>
+          <p>
+            Projects are grouped around systems programming, parallel computing, event streaming,
+            backend services, AI-assisted applications, and product delivery.
+          </p>
+        </div>
+        <div class="filter-row" aria-label="Project filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="systems">Systems</button>
+          <button class="filter-button" type="button" data-filter="gpu">GPU</button>
+          <button class="filter-button" type="button" data-filter="backend">Backend</button>
+          <button class="filter-button" type="button" data-filter="ai">AI</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-tags="systems gpu">
+            <span class="project-type">Linux Kernel</span>
+            <h3>Character Device Driver</h3>
+            <p>Linux character driver with module lifecycle, proc-filesystem debugging, kernel synchronization, timers, and safe concurrent access.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems">
+            <span class="project-type">Operating Systems</span>
+            <h3>Experimental Operating System</h3>
+            <p>Built a toy OS from scratch with scheduling, resource allocation, exception handlers, disk interrupts, semaphores, and process support.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems gpu">
+            <span class="project-type">Computer Architecture</span>
+            <h3>16-Bit RISC Processor</h3>
+            <p>Verilog CPU design covering instruction set, datapath, control unit, memory interface, and hardware-level execution concepts.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="backend systems">
+            <span class="project-type">C++ Market Data</span>
+            <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+            <p>Low-latency market-data feed handler using binary decoding, multicast UDP concepts, and systems-level performance engineering.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="backend">
+            <span class="project-type">Streaming Pipeline</span>
+            <h3>Real-time Stock Market Analysis Pipeline</h3>
+            <p>Event-driven streaming pipeline with ingest, processing, analytics, REST-facing services, and low-latency aggregation patterns.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="backend systems">
+            <span class="project-type">Platform Monitoring</span>
+            <h3>TradeSentinel</h3>
+            <p>Trading infrastructure monitoring platform with containerized services, Kubernetes delivery, CI/CD, REST APIs, and market analytics.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source Code</a>
+              <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="ai backend">
+            <span class="project-type">AI Commerce</span>
+            <h3>AskMyStore</h3>
+            <p>AI-assisted commerce application connecting product discovery, backend APIs, search behavior, and production-style UX.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source Code</a>
+              <a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="ai">
+            <span class="project-type">LangChain</span>
+            <h3>LangChain Chat with Search</h3>
+            <p>Agentic search assistant combining retrieval, tool use, conversational flow, and practical AI integration patterns.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="ai">
+            <span class="project-type">Research</span>
+            <h3>Movie Recommendation System Study</h3>
+            <p>Comparative recommendation-system research with feature engineering and improved error functions across collaborative and content-based models.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source Code</a>
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="backend">
+            <span class="project-type">Web Platform</span>
+            <h3>STRANGERS</h3>
+            <p>Full-stack social web application with server-rendered workflows, authentication concepts, and application-state management.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="backend">
+            <span class="project-type">Hiring Platform</span>
+            <h3>HireLoop</h3>
+            <p>Recruiting workflow project focused on user flows, backend coordination, candidate/job data, and practical product delivery.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems">
+            <span class="project-type">iOS</span>
+            <h3>Pitch Perfect</h3>
+            <p>iOS application demonstrating audio capture, transformation, and mobile interaction design.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="systems">
+            <span class="project-type">Android</span>
+            <h3>TicTacToe Game</h3>
+            <p>Android game project with interactive state management, mobile UI behavior, and gameplay logic.</p>
+            <div class="project-links">
+              <a href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Source Code</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-shell credentials-section reveal" aria-labelledby="credentials-title">
+        <div class="section-kicker">Credentials</div>
+        <div class="credential-grid">
+          <article>
+            <h2 id="credentials-title">Education and publication</h2>
+            <p>
+              Illinois Institute of Technology - M.S., Computer Science<br>
+              National Institute of Technology Calicut - B.S., Computer Science
+            </p>
+          </article>
+          <article class="credential-list">
+            <span>IEEE Publication</span>
+            <h3>A Comparative Study of Movie Recommendation Systems</h3>
+            <p>Feature engineering and improved error functions on collaborative and content-based recommendation models.</p>
+            <div class="project-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
