@@ -1,6 +1,7 @@
 const typedText = document.querySelector("#typed-text");
 const typedPhrases = [
   "CUDA kernels that expose the real bottleneck",
+  "MLIR lowering that makes GPU work efficient",
   "C++ systems code that owns latency",
   "driver-boundary debugging without guesswork",
   "graphics pipelines tuned from CPU to GPU",

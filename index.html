@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#060d0a">
     <meta
       name="description"
-      content="Dev Kumar portfolio for Software Development Engineer roles across C/C++, CUDA, OpenCL, OpenGL, DirectX, device drivers, embedded systems, Linux kernel programming, profiling, and GPU systems."
+      content="Dev Kumar portfolio for Software Development Engineer roles across C/C++, CUDA, OpenCL, OpenGL, DirectX, device drivers, embedded systems, Linux kernel programming, LLVM, MLIR, compiler IR, profiling, and GPU systems."
     >
     <title>Dev Kumar | Software Development Engineer</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -42,12 +42,13 @@
         <div class="trace-line trace-b" aria-hidden="true"></div>
 
         <div class="hero-content">
-          <p class="eyebrow">Software Development Engineer - C/C++, CUDA, GPU systems, device drivers</p>
+          <p class="eyebrow">Software Development Engineer - C/C++, CUDA, GPU systems, LLVM/MLIR, device drivers</p>
           <h1 id="hero-title">I build performance-critical software close to the hardware.</h1>
           <p class="hero-copy">
             8+ years designing, debugging, and optimizing C/C++ systems across CUDA, OpenCL,
             OpenGL, DirectX/D3D-style rendering, Linux kernel and device-driver boundaries,
-            embedded systems, profiling, parallel execution, and GPU/CPU architecture.
+            embedded systems, LLVM/MLIR compiler infrastructure, profiling, parallel execution,
+            and GPU/CPU architecture.
           </p>
           <p class="typed-line" aria-live="polite">
             <span id="typed-prefix">Currently focused on</span>
@@ -66,7 +67,7 @@
           </article>
           <article>
             <strong data-count="40" data-suffix="%">0</strong>
-            <span>latency reduction through parallel processing and profiling</span>
+            <span>latency reduction through parallel processing, profiling, and low-level optimization</span>
           </article>
           <article>
             <strong data-count="30" data-suffix="%">0</strong>
@@ -116,10 +117,10 @@
           </article>
           <article class="signal-card">
             <span class="signal-icon">04</span>
-            <h3>Drivers, embedded, and OS internals</h3>
+            <h3>Drivers, embedded, compilers, and OS internals</h3>
             <p>
-              Linux kernel programming, device drivers, embedded systems, IPC, multithreading,
-              memory-mapped I/O, kernel/driver debugging, and hardware performance counters.
+              Linux kernel programming, device drivers, embedded systems, LLVM, MLIR, compiler IR,
+              lowering, code generation, memory-mapped I/O, and hardware performance counters.
             </p>
           </article>
         </div>
@@ -128,11 +129,11 @@
       <section id="architecture" class="section-shell architecture-section reveal" aria-labelledby="architecture-title">
         <div class="section-kicker">Architecture</div>
         <div class="section-heading">
-          <h2 id="architecture-title">A GPU systems map for compute kernels, driver boundaries, and profiling loops.</h2>
+          <h2 id="architecture-title">A GPU systems map for compute kernels, compiler lowering, driver boundaries, and profiling loops.</h2>
           <p>
             The systems I keep returning to are the ones where a small observation in a trace can change
             the shape of the code: memory movement, queue scheduling, sync fences, cache behavior,
-            shader work, or driver-level dispatch.
+            shader work, compiler IR, lowering, code generation, or driver-level dispatch.
           </p>
         </div>
 
@@ -140,9 +141,9 @@
           <svg class="gpu-diagram" viewBox="0 0 1180 540" role="img" aria-labelledby="diagram-title diagram-desc">
             <title id="diagram-title">GPU systems software workflow</title>
             <desc id="diagram-desc">
-              Flow from C++ application code through compute and graphics APIs, asynchronous streams,
-              device driver and Linux kernel boundaries, GPU engines, memory hierarchy, profiling,
-              hardware counters, and test automation feedback.
+              Flow from C++ application code through compute and graphics APIs, compiler IR,
+              asynchronous streams, device driver and Linux kernel boundaries, GPU engines,
+              memory hierarchy, profiling, hardware counters, and test automation feedback.
             </desc>
             <defs>
               <linearGradient id="gpuFlow" x1="0%" x2="100%" y1="0%" y2="0%">
@@ -244,9 +245,9 @@
 
             <g class="diagram-node">
               <rect x="992" y="330" width="136" height="124" rx="14"/>
-              <text x="1060" y="368">CI + TDD</text>
-              <text x="1060" y="400">tests</text>
-              <text x="1060" y="424">reviews</text>
+              <text x="1060" y="368">Compiler IR</text>
+              <text x="1060" y="400">LLVM MLIR</text>
+              <text x="1060" y="424">lowering</text>
             </g>
 
             <g class="pulse-group">
@@ -261,6 +262,7 @@
         <div class="mobile-flow" aria-label="Mobile architecture summary">
           <article><strong>Model</strong><span>C++ ownership, data layout, job systems, and clean module boundaries</span></article>
           <article><strong>Dispatch</strong><span>CUDA/OpenCL kernels, streams, copies, and synchronization fences</span></article>
+          <article><strong>Lower</strong><span>LLVM, MLIR, IR transforms, optimization passes, and code generation</span></article>
           <article><strong>Render</strong><span>OpenGL/D3D pipeline, shaders, rasterization, buffers, and textures</span></article>
           <article><strong>Measure</strong><span>Profiling traces, hardware counters, benchmarks, and test feedback</span></article>
         </div>
@@ -273,7 +275,8 @@
             <h2 id="rhythm-title">I like the point where the trace stops being noise and starts explaining the machine.</h2>
             <p>
               The work is careful and concrete: shape the data, reduce synchronization, test the edge cases,
-              read the profiler, explain the trade-off, and leave the module easier for the next engineer to reason about.
+              lower the IR cleanly, read the profiler, explain the trade-off, and leave the module easier
+              for the next engineer to reason about.
             </p>
           </div>
           <div class="rhythm-list">
@@ -283,7 +286,7 @@
             </article>
             <article>
               <span class="rhythm-index">Optimize</span>
-              <p>Move the real bottleneck by changing data layout, memory movement, queueing, synchronization, or CPU-GPU handoff.</p>
+              <p>Move the real bottleneck by changing data layout, compiler lowering, memory movement, queueing, synchronization, or CPU-GPU handoff.</p>
             </article>
             <article>
               <span class="rhythm-index">Stabilize</span>
@@ -312,7 +315,7 @@
               <li>Built GPU-accelerated real-time 3D rendering on an OpenGL/DirectX (D3D)-style pipeline (shaders, vertex/index buffers, framebuffers, rasterization, texture mapping), cutting frame time ~30% via draw-call batching and tighter CPU-GPU communication.</li>
               <li>Debugged and optimized close-to-hardware data paths integrating C++ services with GPU compute, using profiling and software performance analysis to remove bottlenecks across CPU and GPU execution.</li>
               <li>Applied object-oriented design and modern C++ (smart pointers, move semantics, RAII) to deliver clean, well-tested, maintainable modules in a complex enterprise codebase.</li>
-              <li>Collaborated cross-functionally to ship quality software engineering solutions on schedule using Agile, CI/CD, and TDD, communicating low-level design trade-offs to non-specialist stakeholders.</li>
+              <li>Leveraged LLVM/MLIR compiler infrastructure to build IR transformation and optimization passes, lowering high-level ML/GPU operations to efficient target code and improving kernel execution efficiency across CPU and GPU architectures.</li>
             </ul>
           </article>
 
@@ -324,7 +327,7 @@
             </div>
             <ul>
               <li>Developed and refactored core C/C++17 backend components for a high-traffic platform, improving execution speed and responsiveness while strengthening stability through cache-aware, OO design.</li>
-              <li>Built profiling and benchmarking tooling in C++ to drive performance analysis and low-level optimization, cutting average request latency 15% by tuning data structures and concurrency.</li>
+              <li>Applied LLVM and MLIR IR with optimization passes (inlining, dead-code elimination, loop optimization) and dialect lowering to tune compiler-generated code, cutting hot-path latency 15% on critical C++ services.</li>
               <li>Authored well-tested, maintainable C/C++ code with unit tests and code reviews, debugging complex software systems and architectures to deliver reliable releases on schedule.</li>
             </ul>
           </article>
